@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpintería Rogers - Mazatlán Villa de Flores</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #5d4037; color: white; text-align: center; padding: 2rem; }
+        .container { width: 90%; max-width: 1000px; margin: auto; padding: 20px; }
+        .section { background: white; margin-bottom: 20px; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #5d4037; border-bottom: 2px solid #5d4037; padding-bottom: 10px; }
+        .muebles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .mueble-card { border: 1px solid #ddd; padding: 10px; border-radius: 5px; text-align: center; }
+        .cta-button { display: block; width: 200px; margin: 20px auto; padding: 15px; background-color: #25d366; color: white; text-align: center; text-decoration: none; border-radius: 50px; font-weight: bold; }
+        footer { text-align: center; padding: 20px; background: #333; color: white; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Carpintería Rogers</h1>
+    <p>Calidad y Tradición en Madera</p>
+    <p>📍 Mazatlán Villa de Flores, Oaxaca</p>
+</header>
+
+<div class="container">
+    <div class="section">
+        <h2>Nuestros Trabajos</h2>
+        <p>Expertos en la fabricación de muebles a medida, puertas, ventanas y acabados finos.</p>
+        <div class="muebles-grid">
+            <div class="mueble-card">
+                <h3>Recámaras</h3>
+                <p>Camas, burós y clósets elegantes.</p>
+            </div>
+            <div class="mueble-card">
+                <h3>Comedores</h3>
+                <p>Mesas y sillas de alta durabilidad.</p>
+            </div>
+            <div class="mueble-card">
+                <h3>Puertas</h3>
+                <p>Diseños clásicos y modernos para tu hogar.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Contacto</h2>
+        <p>¿Tienes un proyecto en mente? ¡Cotiza con nosotros!</p>
+        <a href="https://wa.me/5211234567890" class="cta-button">Enviar WhatsApp</a>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Carpintería Rogers - Hecho en Oaxaca</p>
+</footer>
+
+</body>
+</html>
